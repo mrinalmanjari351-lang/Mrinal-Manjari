@@ -1,0 +1,170 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#box{
+    background-color: blue;
+    color: beige;
+}
+.heading{
+    color:red;
+}
+button{
+    color:blueviolet;
+    background-color: bisque;
+}
+#h1{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+#one{
+    font-size: 25px;
+    line-height: 15px;
+}
+#two{
+    font-size: 15px;
+    line-height:10px ;
+    text-transform: capitalize;
+}
+#outer{
+    font-size: 30px;
+}
+#inner{
+    font-size: 30px;
+}
+#box2{
+    height:100px;
+    width:100px;
+    background-color:pink;
+     border-color: black;
+     border-style: dashed;
+     border-width: 2px;
+     text-align: center;   
+}
+#head1{
+    background-color: aquamarine;
+    width: 200px;
+    height:50px;
+    border-style: dashed;
+    border-color: brown;
+    text-align: center;
+}
+#box3{
+    border-radius: 50%;
+    background-color: bisque;
+    height: 100px;
+    width: 100px;
+    border-style: dashed;
+    
+}
+#box4{
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background-color: blueviolet;
+    width:200px;
+    border-style: solid;
+    border-color: black;
+}
+#box5{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+    border-style: dashed;
+ 
+}
+#navbar{
+    height: 60px;
+    background-color: brown;
+}
+#button{
+    background-color: rgb(255, 191, 0);
+}
+a{
+    margin-right: 100px;
+}
+#content{
+    height: 100px;
+    width: 100px;
+    border-style: solid;
+    border-color: black;
+    display: inline-block;
+}
+footer{
+    background-color: blanchedalmond;
+    text-align: center;
+}
+#box6{
+    height: 100px;
+    width: 100px;
+    background-color: gray;
+    font-size: 2em ;
+}
+#box7{
+    height: 50px;
+    width: 50%;
+    background-color: yellow;
+    font-size: 10px;
+}
+#box10{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    left: 25px;
+}
+#box8{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-style: solid;
+    border-color: black;
+}
+#box9{
+    height: 100px;
+    width: 100px;
+    background-color: rebeccapurple;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    left: 10px;
+}
+#box11{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border-style: solid;
+    border-color: black;
+    position: fixed;
+    top: 0px;
+    left: 250px;
+}
+#box12{
+    height: 100px;
+    width: 100px;
+    background-color: beige;
+    border-style: solid;
+    border-color: black;
+    position: sticky;
+    top: 0px;
+    left: 450px;
+}
+#image{
+   height: 100px;
+    width: 100px;
+    background-color:burlywood;
+    border-style: solid;
+    border-color: black;
+    position: fixed;
+    bottom: 0px;
+    right: 0px; 
+}
+
+
+
+
